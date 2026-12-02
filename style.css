@@ -1,0 +1,305 @@
+
+/* GENERAL SETTINGS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #ffffff;
+    color: #202938;
+    line-height: 1.7;
+}
+
+
+/* NAVIGATION */
+
+header {
+    background: #ffffff;
+    border-bottom: 1px solid #e5e7eb;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.nav {
+    max-width: 1100px;
+    margin: auto;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: #172b4d;
+    font-size: 18px;
+    font-weight: bold;
+    text-decoration: none;
+    letter-spacing: 1px;
+}
+
+.links {
+    display: flex;
+    gap: 25px;
+}
+
+.links a {
+    color: #4b5563;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.links a:hover {
+    color: #172b4d;
+}
+
+
+/* HOME SECTION */
+
+.hero {
+    max-width: 1100px;
+    margin: auto;
+    padding: 110px 20px;
+}
+
+.tag {
+    color: #64748b;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: clamp(36px, 6vw, 65px);
+    line-height: 1.2;
+    margin-bottom: 20px;
+    color: #172b4d;
+}
+
+.hero h1 span {
+    color: #64748b;
+}
+
+.hero-text {
+    max-width: 550px;
+    color: #64748b;
+    margin-bottom: 30px;
+}
+
+.button {
+    display: inline-block;
+    background: #172b4d;
+    color: #ffffff;
+    padding: 12px 22px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.button:hover {
+    background: #334b70;
+}
+
+
+/* GENERAL SECTIONS */
+
+.section {
+    max-width: 1100px;
+    margin: auto;
+    padding: 65px 20px;
+}
+
+.section h2 {
+    font-size: 32px;
+    color: #172b4d;
+    margin-bottom: 15px;
+}
+
+.about-text,
+.intro {
+    max-width: 750px;
+    color: #64748b;
+}
+
+.intro {
+    margin-bottom: 30px;
+}
+
+
+/* ACTIVITIES */
+
+.activity-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.activity-card {
+    width: 100%;
+    padding: 22px;
+    border: 1px solid #e2e8f0;
+    border-radius: 7px;
+    background: #ffffff;
+    color: #202938;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-align: left;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.activity-card:hover {
+    border-color: #172b4d;
+    background: #f8fafc;
+}
+
+.card-left {
+    display: flex;
+    flex-direction: column;
+}
+
+.term {
+    color: #64748b;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+    margin-bottom: 5px;
+}
+
+.activity-card strong {
+    font-size: 17px;
+    color: #172b4d;
+}
+
+.small {
+    color: #94a3b8;
+    font-size: 13px;
+}
+
+.plus {
+    font-size: 25px;
+    color: #172b4d;
+}
+
+
+/* ACTIVITY DETAILS */
+
+.activity-details {
+    padding: 25px;
+    border: 1px solid #e2e8f0;
+    border-radius: 7px;
+    background: #f8fafc;
+}
+
+.activity-details h3 {
+    color: #172b4d;
+    margin-bottom: 10px;
+}
+
+.activity-details p {
+    color: #64748b;
+    margin-bottom: 20px;
+}
+
+.activity-details h4 {
+    color: #172b4d;
+    margin: 25px 0 12px;
+}
+
+.evidence {
+    display: block;
+    width: 100%;
+    max-width: 750px;
+    height: auto;
+    margin: 12px auto 20px;
+    border: 1px solid #e2e8f0;
+    border-radius: 5px;
+    background: #ffffff;
+}
+
+
+/* COURSE REFLECTION */
+
+.reflection-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.reflection-item {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-left: 4px solid #172b4d;
+    border-radius: 6px;
+    padding: 25px;
+}
+
+.reflection-item h3 {
+    color: #172b4d;
+    font-size: 16px;
+    margin-bottom: 12px;
+}
+
+.reflection-item p {
+    color: #64748b;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+
+/* FOOTER */
+
+footer {
+    margin-top: 50px;
+    padding: 30px 20px;
+    text-align: center;
+    border-top: 1px solid #e5e7eb;
+    color: #94a3b8;
+    font-size: 13px;
+}
+
+
+
+
+@media (max-width: 600px) {
+
+    .nav {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .links {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero {
+        padding: 75px 20px;
+    }
+
+    .section h2 {
+        font-size: 27px;
+    }
+
+    .activity-card {
+        padding: 17px;
+    }
+
+    .activity-details {
+        padding: 18px;
+    }
+
+    .reflection-item {
+        padding: 18px;
+    }
+
+}
